@@ -47,6 +47,7 @@ Inspired by the [founders-kit](https://github.com/avinash201199/founders-kit).
 
 ## 🎥 Video Lectures & Cases
 *Procedural walk-throughs and grand rounds.*
+- [Medical Wysdom](https://www.medicalwysdom.ai/library) - High-quality, ultra-short clinical videos ("Pearls") and a private forum for clinician-to-clinician insight sharing ("Morning Rounds").
 - [Miami Vascular YouTube Channel](https://www.youtube.com/user/MiamiVascular) - Excellent case walk-throughs and technique explanations.
 - [SIR YouTube Channel](https://www.youtube.com/user/SIRSpecialists) - Webinars, RFS (Resident, Fellow, and Student) lectures, and procedural overviews.
 - [CIRSE Library (Free Tier)](https://library.cirse.org/) - Select free webcasts and procedural videos from the annual congress.
